@@ -1,0 +1,16 @@
+{
+  "tests_passed": 8,
+  "total_tests": 8,
+  "avg_youtube_latency_ms": 792.1,
+  "verified_known_songs_ratio": "5/5",
+  "results": {
+    "Service Init": "PASS",
+    "Known Songs Verification": "PASS",
+    "Banned Pattern Suppression": "PASS",
+    "Unavailable Song Rejection": "PASS",
+    "Cache Rerun Safety": "PASS",
+    "Multilingual Guard & Fallback": "PASS",
+    "Telemetry Data Integrity": "PASS",
+    "End-to-End Recommender Pipeline": "PASS"
+  }
+}

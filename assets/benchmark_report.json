@@ -1,0 +1,13 @@
+{
+  "worker_startup_seconds": 3.43,
+  "total_consecutive_requests": 10,
+  "successful_requests": 10,
+  "avg_total_latency_ms": 36.7,
+  "std_total_latency_ms": 52.9,
+  "avg_ipc_overhead_ms": 4.0,
+  "std_ipc_overhead_ms": 1.0,
+  "worker_crashes_detected": 1,
+  "worker_recoveries_successful": 1,
+  "initial_pid": 56467,
+  "recovered_pid": 56474
+}
